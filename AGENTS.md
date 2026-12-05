@@ -19,4 +19,4 @@ This repository is the source of the unofficial lint-staged community docs, publ
 
 - Components (`Steps`, `Card`, `CardGroup`, `Note`, `Warning`, `Tabs`, `CodeGroup`, `Accordion`) only in `.mdx` files. MDX runs no code, and `{expressions}` outside code are dropped.
 - `revdoku.json` holds the Ask welcome line (plain text, no links, 200 characters) and up to 8 starter questions (90 characters each).
-- Format reference: https://docs.revdoku.com/docs-sites.md
+- Format reference: https://support.revdoku.com/docs-sites.md
