@@ -1,6 +1,6 @@
 {
   "ask": {
-    "welcome": "Ask a question about lint-staged. These are unofficial community docs. Report lint-staged bugs on its GitHub page.",
+    "welcome": "Ask a question about lint-staged. Report lint-staged bugs on its GitHub page.",
     "questions": [
       "How do I set up lint-staged with Husky?",
       "How do I run ESLint and Prettier on staged files?",
